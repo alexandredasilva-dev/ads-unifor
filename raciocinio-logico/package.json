@@ -1,0 +1,17 @@
+{
+  "name": "raciocinio-logico",
+  "version": "1.0.0",
+  "description": "Exercícios de Raciocínio Lógico e Algoritmos (ADS/UNIFOR).",
+  "main": "main.js",
+  "type": "commonjs",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node main.js",
+    "test": "node --test"
+  },
+  "author": "Alexandre da Silva",
+  "license": "MIT",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
